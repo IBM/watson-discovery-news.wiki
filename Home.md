@@ -1,10 +1,10 @@
 # Short Name
 
-a few words...
+Create a cognitive search Node.js app with Watson Discovery
 
 # Short Description
 
-a complete sentence
+Create a cognitive Node.js web app that allows a user to search the latest news and view trending issues with Watson Discovery News.
 
 # Offering Type
 
@@ -12,7 +12,7 @@ Cognitive
 
 # Introduction
 
-Built for developers familiar with JavaScript and Node.js that are interested in making a web UI chatbot with cognitive abilities. This journey makes use of the Watson Node.js SDK to include conversation interaction, anger detection, natural language understanding, and answer discovery. FAQ answers are discovered from a collection of FAQ documents. Built as a fictional financial institution, this app calls out to simple banking services code as an example of how to include external business data in a conversation response.
+Built for developers familiar with JavaScript and Node.js that are interested in making a web UI with cognitive abilities. This journey makes use of the Watson Node.js SDK to search and view trending news via Watson Discovery. We also include tutorials on how to extend Discovery to fit other needs, such as integrating with Slack.
 
 # Authors
 
