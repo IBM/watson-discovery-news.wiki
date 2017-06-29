@@ -72,9 +72,9 @@ When the reader has completed this journey, they will understand how to:
 # Blog(s)
 
  * Blog #1 (View Trending Topics via API): https://github.com/IBM/watson-discovery-news/blob/master/doc/news-feed-trending-topics.md
-  * Video for Blog #1: https://github.com/IBM/watson-discovery-news/blob/master/doc/news-feed-trending-topics.mp4
+   * Video for Blog #1: https://github.com/IBM/watson-discovery-news/blob/master/doc/news-feed-trending-topics.mp4
  * Blog #2 (Node.js, Promises and Callbacks): https://github.com/IBM/watson-discovery-news/blob/master/doc/promises-over-callback.md
-  * Video for Blog #2: https://github.com/IBM/watson-discovery-news/blob/master/doc/promises-over-callback.mp4
+   * Video for Blog #2: https://github.com/IBM/watson-discovery-news/blob/master/doc/promises-over-callback.mp4
  * Blog #3 (Integrate with Slack): https://github.com/IBM/watson-discovery-news/blob/master/doc/slack-bot-integration.md
 
 # Links
