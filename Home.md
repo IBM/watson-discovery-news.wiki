@@ -38,9 +38,9 @@ Watson Discovery News is a default data collection that is associated with the W
 
 This journey will demonstrate two use cases for accessing Watson Discovery News:
 
-*Trending Topics in the News*: Identify popular topics over the past 24 hours. Topics can be general, or for a specific industry or category.
+**Trending Topics in the News**: Identify popular topics over the past 24 hours. Topics can be general, or for a specific industry or category.
 
-*Search*: Query for the most relevant new articles about a specific topic or subject. Results will include enrichment data, such as article summary text and sentiment analysis.
+**Search**: Query for the most relevant new articles about a specific topic or subject. Results will include enrichment data, such as article summary text and sentiment analysis.
 
 When the reader has completed this journey, they will understand how to:
 
