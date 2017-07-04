@@ -1,10 +1,10 @@
 # Short Name
 
-Create a cognitive search Node.js app with Watson Discovery
+Create a cognitive news search and trends application
 
 # Short Description
 
-Create a cognitive Node.js web app that allows a user to search the latest news and view trending issues with Watson Discovery News.
+Create a cognitive Node.js web application to surface insights from the latest news using the cloud-native Watson Discovery service.
 
 # Offering Type
 
@@ -12,7 +12,7 @@ Cognitive
 
 # Introduction
 
-Built for developers familiar with JavaScript and Node.js that are interested in making a web UI with cognitive abilities. This journey makes use of the Watson Node.js SDK to search and view trending news via Watson Discovery. We also include tutorials on how to extend Discovery to fit other needs, such as integrating with Slack.
+Want to include the latest news in your web application? For developers familiar with JavaScript and Node.js, this journey quickly demonstrates how to build your own news mining web application with Watson Discovery service. Leverage the Watson Node.js SDK to build your news app to search the latest news, find trends, and even integrate it with other applications such as Slack.
 
 # Authors
 
@@ -32,19 +32,18 @@ By Ankur Patel and Rich Hagarty
 
 # Overview
 
-In this developer journey, we will build a Node.js web application that will use the Watson Discovery Service to access Watson Discovery News.
+This journey demonstrates how to build a news mining web application with Watson Discovery Service using the Watson Node.js SDK.
 
-Watson Discovery News is a default data collection that is associated with the Watson Discovery Service. It is a dataset of primarily English language news sources that is updated continuously, with approximately 300,000 new articles and blogs added daily.
+Watson Discovery Service enables development of cloud native applications for cognitive search and content analytics. Watson Discovery News is available as pre-enriched data collection within Watson Discovery offering a ready-to-use dataset of the latest news updated continuously, with approximately 300,000 new articles and blogs added daily.
 
-This journey will demonstrate two use cases for accessing Watson Discovery News:
+This journey demonstrates two use cases using Watson Discovery News:
 
+ * **Search**: Query for the most relevant new articles about a specific topic or subject. Since the news collection is pre-enriched with natural language processing, you can query not just on keywords or categories but also on concepts, sentiment, relations to get richer search responses.
  * **Trending Topics in the News**: Identify popular topics over the past 24 hours. Topics can be general, or for a specific industry or category.
-
- * **Search**: Query for the most relevant new articles about a specific topic or subject. Results will include enrichment data, such as article summary text and sentiment analysis.
 
 When the reader has completed this journey, they will understand how to:
 
- * Create a web app that using Watson Discovery and Node.js
+ * Create a news mining web application with Watson Discovery using Node.js
  * Learn basic Watson Discovery features, like how to search and find trending results.
  * Build a RSS News Feed generator to push Trending Topic news to your favorite RSS reader.
  * Build a SlackBot to access the Search feature from Slack.
