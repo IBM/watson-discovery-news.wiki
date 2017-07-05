@@ -12,7 +12,7 @@ Cognitive
 
 # Introduction
 
-Want to include the latest news in your web application? For developers familiar with JavaScript and Node.js, this journey quickly demonstrates how to build your own news mining web application with Watson Discovery service. Leverage the Watson Node.js SDK to build your news app to search the latest news, find trends, and even integrate it with other applications such as Slack.
+Want to include the latest news in your web application? Using NLP enriched news data can help your application make dynamic connections across current events faster. For developers familiar with JavaScript and Node.js, this journey quickly demonstrates how to build your own news mining web application with Watson Discovery service. Leverage the Watson Node.js SDK to build your news app to search the latest news, find trends, and even integrate it with other applications such as Slack.
 
 # Authors
 
