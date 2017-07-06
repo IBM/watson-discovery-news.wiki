@@ -28,7 +28,7 @@ By Ankur Patel and Rich Hagarty
 
 # Video
 
-* https://github.com/IBM/watson-discovery-news/blob/master/doc/watson-discovery-video.mp4
+* https://www.youtube.com/watch?v=EZGgvci9nC0
 
 # Overview
 
