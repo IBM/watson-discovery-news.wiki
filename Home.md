@@ -74,7 +74,7 @@ When the reader has completed this journey, they will understand how to:
    * Video for Blog #1: https://github.com/IBM/watson-discovery-news/blob/master/doc/news-feed-trending-topics.mp4
  * Blog #2: https://developer.ibm.com/code/?p=18088&preview=1&_ppp=e6d87b71d9
    * Video for Blog #2: https://github.com/IBM/watson-discovery-news/blob/master/doc/promises-over-callback.mp4
- * Blog #3: https://github.com/IBM/watson-discovery-news/blob/master/doc/slack-bot-integration.md
+ * Blog #3: https://developer.ibm.com/code/?p=18091&preview=1&_ppp=dbf776acf9
 
 # Links
 
