@@ -70,11 +70,11 @@ When the reader has completed this journey, they will understand how to:
 
 # Blog(s)
 
- * http://developer.ibm.com/code/?p=18086&preview=1&_ppp=2ac6a32a7e
+ * Blog #1: https://developer.ibm.com/code/?p=18086&preview=1&_ppp=2ac6a32a7e
    * Video for Blog #1: https://github.com/IBM/watson-discovery-news/blob/master/doc/news-feed-trending-topics.mp4
- * Blog #2 (Node.js, Promises and Callbacks): https://github.com/IBM/watson-discovery-news/blob/master/doc/promises-over-callback.md
+ * Blog #2: https://developer.ibm.com/code/?p=18088&preview=1&_ppp=e6d87b71d9
    * Video for Blog #2: https://github.com/IBM/watson-discovery-news/blob/master/doc/promises-over-callback.mp4
- * Blog #3 (Integrate with Slack): https://github.com/IBM/watson-discovery-news/blob/master/doc/slack-bot-integration.md
+ * Blog #3: https://github.com/IBM/watson-discovery-news/blob/master/doc/slack-bot-integration.md
 
 # Links
 
