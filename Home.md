@@ -70,7 +70,7 @@ When the reader has completed this journey, they will understand how to:
 
 # Blog(s)
 
- * Blog #1 (View Trending Topics via API): https://github.com/IBM/watson-discovery-news/blob/master/doc/news-feed-trending-topics.md
+ * http://developer.ibm.com/code/?p=18086&preview=1&_ppp=2ac6a32a7e
    * Video for Blog #1: https://github.com/IBM/watson-discovery-news/blob/master/doc/news-feed-trending-topics.mp4
  * Blog #2 (Node.js, Promises and Callbacks): https://github.com/IBM/watson-discovery-news/blob/master/doc/promises-over-callback.md
    * Video for Blog #2: https://github.com/IBM/watson-discovery-news/blob/master/doc/promises-over-callback.mp4
